@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//tmp/**)",
+      "Read(//tmp/ListSync/**)",
+      "Read(//Users/dev/**)",
+      "Bash(git -C /tmp rev-parse --show-toplevel)"
+    ]
+  }
+}
